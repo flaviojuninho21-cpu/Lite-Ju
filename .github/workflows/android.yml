@@ -1,4 +1,4 @@
-name: Lite Ju Beta
+name: Lite Ju Free and Pro
 on: [push, workflow_dispatch]
 jobs:
   build:
@@ -15,9 +15,14 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - run: gradle :app:assembleDebug --stacktrace
+      - run: gradle :app:assembleFreeDebug :app:assembleProDebug --stacktrace
       - uses: actions/upload-artifact@v4
         with:
-          name: Lite-Ju-Beta-1
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: Lite-Ju-Free
+          path: app/build/outputs/apk/free/debug/*.apk
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Lite-Ju-Pro
+          path: app/build/outputs/apk/pro/debug/*.apk
           if-no-files-found: error
