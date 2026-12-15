@@ -1,2 +1,2 @@
 plugins { id 'com.android.application' version '8.7.3' }
-android { namespace 'com.liteju.launcher'; compileSdk 35; defaultConfig { applicationId 'com.liteju.launcher'; minSdk 26; targetSdk 34; versionCode 4; versionName '0.4-beta' } ; flavorDimensions 'edition'; productFlavors { publicApp { dimension 'edition' }; ownerTest { dimension 'edition'; applicationIdSuffix '.test' } } }
+android { namespace 'com.liteju.launcher'; compileSdk 35; defaultConfig { applicationId 'com.liteju.launcher'; minSdk 26; targetSdk 34; versionCode 5; versionName '0.5-beta' } ; flavorDimensions 'edition'; productFlavors { publicApp { dimension 'edition' }; ownerTest { dimension 'edition'; applicationIdSuffix '.test' } } }
