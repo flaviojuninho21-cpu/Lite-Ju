@@ -1,4 +1,5 @@
 package com.liteju.launcher;
+import android.graphics.drawable.Drawable;
 import android.app.*;import android.os.*;import android.content.*;import android.content.pm.*;import android.graphics.Color;import android.view.*;import android.widget.*;import java.util.*;
 public class Home extends Activity {
  final ArrayList<ResolveInfo> apps=new ArrayList<>(); final HashMap<String,String> folders=new HashMap<>(); GridView grid; android.content.SharedPreferences prefs; String opened=null; final ArrayList<Object> items=new ArrayList<>();
